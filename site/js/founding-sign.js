@@ -151,7 +151,7 @@
 
     function postSign(typedName) {
         return fetchJson(
-            API_BASE + '/api/groups/' + GROUP_ID + '/rules/agreement',
+            API_BASE + '/api/agreements/' + AGREEMENT_SLUG + '/sign',
             {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
